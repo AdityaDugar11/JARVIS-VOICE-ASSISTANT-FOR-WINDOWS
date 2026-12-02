@@ -106,13 +106,13 @@ Edit the `.env` file (or set environment variables):
 | Phase | Status | Features |
 |-------|--------|----------|
 | Phase 1 | ✅ Done | Voice + Ollama brain + memory |
-| Phase 2 | 🔜 | Desktop automation (apps, volume, keyboard) |
-| Phase 3 | 🔜 | File intelligence (CRUD, conversions) |
-| Phase 4 | 🔜 | Screen & camera vision |
-| Phase 5 | 🔜 | Telegram remote control |
-| Phase 6 | 🔜 | Web & media features |
-| Phase 7 | 🔜 | WhatsApp automation |
-| Phase 8 | 🔜 | Advanced features (code sandbox, PPT, routines) |
+| Phase 2 | ✅ Done | Desktop automation (apps, volume, keyboard) |
+| Phase 3 | ✅ Done | File intelligence (CRUD, conversions) |
+| Phase 4 | ✅ Done | Screen & camera vision |
+| Phase 5 | ✅ Done | Telegram remote control |
+| Phase 6 | ✅ Done | Web & media features |
+| Phase 7 | ✅ Done | WhatsApp automation |
+| Phase 8 | ✅ Done | Advanced features (code sandbox, PPT, routines) |
 
 ---
 
@@ -149,5 +149,4 @@ To add a new action:
 ---
 
 *Built with ❤️ — Fully local, fully private, fully yours.*
-# JARVIS-VOICE-ASSISTANT-FOR-WINDOWS
 # JARVIS-VOICE-ASSISTANT-FOR-WINDOWS

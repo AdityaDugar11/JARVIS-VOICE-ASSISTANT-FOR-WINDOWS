@@ -1,0 +1,58 @@
+# ============================================
+#  JARVIS GOAT — Requirements
+#  Python 3.11.x
+#  Install: pip install -r requirements.txt
+# ============================================
+
+# ── Core AI / ML ─────────────────────────────
+tensorflow==2.20.0
+tf-keras==2.20.1
+deepface==0.0.99
+numpy==2.4.4
+
+# ── Computer Vision ──────────────────────────
+opencv-python-headless==4.11.0.86
+Pillow==12.2.0
+easyocr==1.7.2
+rembg==2.0.65
+pytesseract==0.3.13
+
+# ── LLM / Ollama ─────────────────────────────
+ollama==0.6.1
+httpx==0.27.0
+
+# ── Voice (TTS / STT) ────────────────────────
+edge-tts==7.2.7
+SpeechRecognition==3.14.5
+PyAudio==0.2.14
+pygame==2.6.1
+
+# ── GUI / Desktop ────────────────────────────
+customtkinter==5.2.2
+pyautogui==0.9.54
+pynput==1.8.1
+keyboard==0.13.5
+pyperclip==1.11.0
+pystray==0.19.5
+
+# ── Document Processing ──────────────────────
+PyPDF2==3.0.1
+PyMuPDF==1.27.1
+python-docx==1.2.0
+python-pptx==1.0.2
+openpyxl==3.1.5
+reportlab==4.4.0
+docx2pdf==0.1.8
+
+# ── Networking / API ─────────────────────────
+aiohttp==3.13.3
+requests==2.31.0
+fastapi==0.115.0
+uvicorn==0.30.0
+websockets==16.0
+
+# ── Telegram Bot ─────────────────────────────
+python-telegram-bot==13.15
+
+# ── System Monitoring ────────────────────────
+psutil==7.2.2

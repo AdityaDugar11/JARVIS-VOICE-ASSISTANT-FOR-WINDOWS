@@ -1,0 +1,4 @@
+dist/JARVIS_Portable/python/Lib/site-packages/tensorflow/python/_pywrap_tensorflow_common.dll
+dist/JARVIS_Portable/python/Lib/site-packages/torch/lib/torch_cpu.dll
+dist/JARVIS_Portable/python/Lib/site-packages/llvmlite/binding/llvmlite.dll
+
