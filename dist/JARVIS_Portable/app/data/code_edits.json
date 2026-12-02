@@ -1,9 +1,0 @@
-[
-  {
-    "file": "config.py",
-    "instruction": "change default model to gemma5",
-    "timestamp": "2026-04-12T21:44:30.713570",
-    "backup": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\ui\\..\\data\\code_backups\\config_20260412_214518.py",
-    "diff_lines": 37
-  }
-]

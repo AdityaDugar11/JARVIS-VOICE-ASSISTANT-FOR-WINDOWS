@@ -7,13 +7,16 @@ __pycache__/
 *.env
 !.env.example
 
-# Logs & Code Backups
+# Runtime data, temp, logs & code backups
+/data/
+/temp/
+/logs/
 logs/
 *.log
 *.log.*
-data/code_backups/
+dist/JARVIS_Portable/app/data/
+dist/JARVIS_Portable/app/temp/
 dist/JARVIS_Portable/app/logs/
-dist/JARVIS_Portable/app/data/code_backups/
 
 # Large binaries (>100 MB GitHub limit)
 dist/JARVIS_Portable/python/Lib/site-packages/tensorflow/python/_pywrap_tensorflow_common.dll
