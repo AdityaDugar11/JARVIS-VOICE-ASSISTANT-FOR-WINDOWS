@@ -1,0 +1,89 @@
+2026-05-10 09:49:12 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-10 11:01:11 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: screenshot | params: {}
+2026-05-10 11:11:37 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: keyboard_shortcut | params: {'keys': 'ctrl+v'}
+2026-05-10 11:12:07 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: keyboard | params: {'keys': 'shift+enter'}
+2026-05-10 11:21:34 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: organize_folder | params: {'path': ''}
+2026-05-10 11:23:05 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: organize_folder | params: {'path': ''}
+2026-05-10 11:23:57 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: organize_folder | params: {'path': ''}
+2026-05-11 08:34:18 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'Downloads'}
+2026-05-11 08:35:07 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: search_file | params: {'filename': 'assistant', 'folder': 'Downloads'}
+2026-05-11 09:54:39 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: keyboard_shortcut | params: {'keys': 'right'}
+2026-05-11 10:01:28 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: analyze_screen | params: {'prompt': 'Read and dictate the text on the current screen in a natural way'}
+2026-05-11 11:32:54 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: focus_app | params: {'app_name': 'chrome'}
+2026-05-11 11:33:26 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: close_app | params: {'app_name': 'chrome'}
+2026-05-11 11:39:37 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: write_code | params: {'description': "A simple 'Hello World' program that prints a friendly greeting since the user wants a basic starting point", 'language': 'python', 'target': 'notepad'}
+2026-05-11 11:40:52 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: write_code | params: {'description': 'A simple Python program using exactly three variables to check if a number is divisible by another number, written without any exception handling.', 'language': 'python', 'target': 'notepad'}
+2026-05-11 11:44:41 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: write_code | params: {'description': "A simple program with three variables to check divisibility. If the divisor is zero, it will print 'Stranger things cannot be divided by zero' instead of crashing, without using try-except blocks.", 'language': 'python', 'target': 'notepad'}
+2026-05-11 11:52:29 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: write_code | params: {'description': 'A detailed document in Notepad explaining Exception Handling. It should include: 1. Definition of Exception Handling. 2. A program WITHOUT exception handling showing a ZeroDivisionError. 3. A program WITH exception handling using try-except blocks to handle ZeroDivisionError. Use clear bullet points for definitions.', 'language': 'python', 'target': 'notepad'}
+2026-05-11 11:54:47 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: type_in_notepad | params: {'text': 'Airtel Company Analysis and Documentation\n\nDefinition: Exception Handling is a mechanism to handle runtime errors so that the normal flow of the application can be maintained.\n\n1. Without Exception Handling:\nIn this approach, if an error occurs, the program terminates abruptly and crashes, showing a system error to the user.\n\n2. With Exception Handling:\nUsing try and catch blocks, the program can intercept the error, handle it gracefully, and continue execution without crashing.\n\nProgram Implementation for Airtel Project:\n[Detailed code implementing error handling for network connectivity and billing modules]'}
+2026-05-11 12:37:38 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: summarize_file | params: {'filename': 'experential.pdf', 'folder': 'Downloads'}
+2026-05-11 12:39:29 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: summarize_file | params: {'filename': 'experential.pdf', 'folder': 'Downloads'}
+2026-05-11 12:48:30 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-11 12:52:23 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: close_app | params: {'app_name': 'Saregama'}
+2026-05-11 13:03:14 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'Downloads/experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-11 13:04:57 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'C:\\Users\\adity\\Downloads\\experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-11 13:05:51 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'C:\\Users\\adity\\Downloads\\experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-11 13:07:46 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'C:\\Users\\adity\\Downloads\\experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-11 13:10:29 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'C:\\Users\\adity\\Downloads\\experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-11 13:17:56 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: project_presentation | params: {'project': 'C:\\Users\\adity\\Downloads\\experential.pdf', 'slides': 10, 'theme': 'dark'}
+2026-05-12 09:13:18 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: build_website | params: {'description': 'A comprehensive and interactive educational website to learn and practice adjectives, including definitions, types of adjectives, examples, and a quiz section for users.', 'website_type': 'auto', 'color_scheme': 'auto', 'font': 'auto', 'tech_stack': 'html_css_js'}
+2026-05-12 09:17:23 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'Microsoft Store'}
+2026-05-12 09:23:05 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: close_app | params: {'app_name': 'PowerPoint'}
+2026-05-12 09:23:35 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-05-12 09:23:51 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: agent_task | params: {'task': "Open Chrome, type 'gammaa' in the address bar and press enter"}
+2026-05-12 09:24:15 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-05-12 09:24:27 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: type_text | params: {'text': 'gammaa'}
+2026-05-12 09:33:46 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: lock_jarvis | params: {}
+2026-05-12 09:34:47 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: system | params: {'command': 'lock'}
+2026-05-15 12:44:25 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: learn_face | params: {'name': 'Aditya Duggadd', 'relationship': 'owner'}
+2026-05-15 12:46:05 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: translate | params: {'text': 'How are you', 'language': 'Kannada'}
+2026-05-15 14:23:06 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: system | params: {'command': 'shutdown'}
+2026-05-17 10:52:06 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-05-17 11:16:22 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: close_app | params: {'app_name': 'ollama'}
+2026-05-17 11:16:49 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: search | params: {'query': 'current turmeric rate'}
+2026-05-17 11:18:11 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'whatsapp'}
+2026-05-17 11:24:18 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: set_reminder | params: {'minutes': 10, 'message': '10:15 minute wala reminder'}
+2026-05-17 12:07:34 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: file | params: {'operation': 'open', 'path': 'Downloads'}
+2026-05-17 12:09:16 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: whatsapp_file | params: {'contact': 'ECT project group', 'file_path': 'selected_file'}
+2026-05-19 12:28:54 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: system | params: {'command': 'lock'}
+2026-05-19 13:52:29 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: create_reel | params: {'topic': 'The future of Artificial Intelligence and how it is changing the world', 'style': 'tech'}
+2026-05-19 13:54:03 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: generate_image | params: {'prompt': 'A cute fluffy cat sitting on a cozy sofa, holding a tiny modern smartphone with its paws and looking at the screen with a curious expression, high detail, 8k resolution, cinematic lighting, adorable and realistic'}
+2026-05-19 13:56:05 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: generate_styled_image | params: {'prompt': 'a cute fluffy cat dancing on two legs, wearing a tiny party hat, colorful disco lights in the background, cinematic lighting, highly detailed', 'style': 'realistic'}
+2026-05-22 20:33:26 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: build_website | params: {'description': 'A modern, sleek crypto exchange interface inspired by Everswap. It features a dark theme with glassmorphism, gradient accents in blue and purple, and a professional fintech aesthetic. Key elements include a header with wallet connect, a hero section with a prominent call to action, a visual interactive swap widget, a metrics dashboard, feature cards, an FAQ section, and a responsive footer. Built with smooth fade-in animations and modern sans-serif typography like Poppins.', 'website_type': 'ecommerce', 'color_scheme': 'Dark theme with blue and purple gradients', 'font': 'Poppins', 'tech_stack': 'react', 'project_name': 'Everswap_Clone'}
+2026-05-22 20:35:55 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: edit_code | params: {'path': 'App.js', 'instruction': "Fix the lucide-react error by ensuring all icons are correctly imported from 'lucide-react' and that the package is properly installed in the project dependencies. Replace any missing or incorrect icon components with the correct ones from the library."}
+2026-05-22 20:40:40 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-22 20:41:18 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: build_website | params: {'description': 'A modern, sleek crypto exchange interface similar to Everswap. Features include a dark theme with blue and purple gradients, glassmorphism cards, a professional header with wallet connect, a visual swap widget, a metrics dashboard, feature cards, and a responsive footer. Uses smooth animations and Inter/Poppins typography.', 'website_type': 'landing', 'color_scheme': 'Dark theme with blue and purple gradients', 'font': 'Poppins', 'tech_stack': 'html_css_js'}
+2026-05-22 21:08:36 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-23 19:06:26 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: type_text | params: {'text': '253253'}
+2026-05-23 21:54:39 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-23 21:56:26 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-05-23 23:02:00 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-05-23 23:06:59 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: generate_image | params: {'prompt': 'A cinematic and emotional scene of Sunrisers Hyderabad players looking heartbroken and disappointed on a cricket field after losing the IPL 2026 final, stadium lights dimmed, dramatic atmosphere, high detail, 8k resolution'}
+2026-05-23 23:08:13 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: generate_image | params: {'prompt': 'A cinematic ultra realistic wide shot of the Royal Challengers Bangalore team celebrating wildly on a grand podium, lifting the IPL 2026 trophy under golden confetti and bright stadium lights, Virat Kohli and teammates cheering with immense joy, high detail, 8k resolution, celebratory atmosphere'}
+2026-05-23 23:10:09 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: generate_image | params: {'prompt': 'A cinematic and hyper realistic wide shot of the Royal Challengers Bangalore team celebrating wildly on a podium, lifting the IPL 2026 gold trophy under bright stadium lights, golden confetti falling from the sky, players in their red and gold jerseys with expressions of extreme joy and victory, crowded stadium in the background, 8k resolution, epic sports victory atmosphere'}
+2026-06-03 19:35:17 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'youtube'}
+2026-06-03 19:39:11 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: image_to_pdf | params: {'file': 'C:\\Users\\adity\\Downloads\\WhatsApp Image 2026-06-03 at 9.09.54 AM.jpeg'}
+2026-06-03 19:40:38 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: focus_app | params: {'app_name': 'chrome'}
+2026-06-03 19:41:05 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: close_app | params: {'app_name': 'chrome'}
+2026-06-05 23:19:28 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-06-05 23:36:14 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: create_reel | params: {'topic': 'artificial intelligence', 'style': 'tech'}
+2026-06-05 23:39:21 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: create_presentation | params: {'topic': 'Artificial Intelligence', 'num_slides': 5, 'theme': 'dark'}
+2026-06-05 23:42:34 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: keyboard_shortcut | params: {'keys': 'alt+f4'}
+2026-06-05 23:43:21 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: system | params: {'command': 'shutdown'}
+2026-06-09 20:02:50 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-06-10 12:33:19 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_app | params: {'app_name': 'chrome'}
+2026-06-10 12:33:46 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: search | params: {'query': 'Gemini'}
+2026-06-10 12:34:44 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: keyboard_shortcut | params: {'keys': 'ctrl+w'}
+2026-06-10 12:35:36 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: type_text | params: {'text': 'Gemini'}
+2026-06-10 12:42:43 | INFO     | JARVIS.actions | confirmation.py:91 | CONFIRMATION_REQUESTED: system ({'command': 'shutdown'})
+2026-06-10 12:43:08 | INFO     | JARVIS.actions | confirmation.py:109 | CONFIRMATION_UNCLEAR: system ({'command': 'shutdown'})
+2026-06-10 12:43:20 | INFO     | JARVIS.actions | confirmation.py:91 | CONFIRMATION_REQUESTED: system ({'command': 'shutdown'})
+2026-06-10 12:43:40 | INFO     | JARVIS.actions | confirmation.py:116 | CONFIRMED: system ({'command': 'shutdown'})
+2026-06-10 12:43:40 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: system | params: {'command': 'shutdown'}
+2026-06-19 15:00:32 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: set_timer | params: {'seconds': 1500, 'message': 'Timer khatam ho gaya Boss'}
+2026-06-19 15:01:08 | INFO     | JARVIS.actions | main.py:2545 | JARVIS session ended
+2026-06-26 21:26:52 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_chrome_tabs | params: {'urls': ['https://mail.gov.in']}
+2026-06-26 21:27:33 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: open_chrome_tabs | params: {'urls': ['https://mail.gov.in']}
+2026-07-01 18:54:07 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: agent_task | params: {'task': 'Take a screenshot and send it to the user on Telegram'}
+2026-07-01 18:54:26 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: take_screenshot | params: {}
+2026-07-01 18:54:41 | INFO     | JARVIS.actions | main.py:821 | ACTION_EXECUTED: conversation | params: {'response': 'Screenshot captured. Please select the contact in Telegram to send the image.'}

@@ -1,0 +1,55 @@
+[
+  {
+    "topic": "Assignment deadline",
+    "content": "Assignment submit karna hai today",
+    "importance": 9,
+    "timestamp": "2026-04-07T10:24:28.639787",
+    "date_friendly": "April 07, 2026 at 10:24 AM",
+    "tags": [
+      "assignment",
+      "submit",
+      "karna",
+      "today"
+    ]
+  },
+  {
+    "topic": "Aditya ka baap",
+    "content": "Ram",
+    "importance": 8,
+    "timestamp": "2026-04-08T09:41:50.846441",
+    "date_friendly": "April 08, 2026 at 09:41 AM",
+    "tags": [
+      "ram"
+    ]
+  },
+  {
+    "topic": "Aditya ka baap",
+    "content": "Ram nahi hai",
+    "importance": 8,
+    "timestamp": "2026-04-08T09:44:21.265856",
+    "date_friendly": "April 08, 2026 at 09:44 AM",
+    "tags": [
+      "ram",
+      "nahi"
+    ]
+  },
+  {
+    "topic": "Work discussion",
+    "content": "User: try this given you never across our present deployment of operating system will never get an error correction\nJARVIS: Boss, aap keh rahe hain ki is operating system deployment mein error correction nahi milega. Ye toh kaafi risky situation hai! Agar system crash hua toh recovery mushkil hogi. Kya aap chahte hain ki m",
+    "importance": 5,
+    "timestamp": "2026-05-11T11:49:37.166900",
+    "date_friendly": "May 11, 2026 at 11:49 AM",
+    "tags": [
+      "user",
+      "try",
+      "given",
+      "you",
+      "never",
+      "across",
+      "our",
+      "present",
+      "deployment",
+      "operating"
+    ]
+  }
+]

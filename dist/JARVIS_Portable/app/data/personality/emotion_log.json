@@ -1,0 +1,542 @@
+[
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:00:25.234052",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:01:08.654316",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:01:53.129852",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:10:52.825137",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:11:32.662598",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:12:05.621045",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-10T11:18:24.298101",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:19:04.461682",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:21:30.753642",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-10T11:23:01.971389",
+    "hour": 11
+  },
+  {
+    "emotion": "sad",
+    "source": "text",
+    "timestamp": "2026-05-11T08:34:14.832003",
+    "hour": 8
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T08:34:47.802726",
+    "hour": 8
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T08:35:55.230994",
+    "hour": 8
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T10:01:25.247100",
+    "hour": 10
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:31:59.793225",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:33:18.873613",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:34:32.897733",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:35:15.120077",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:35:54.840678",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:38:10.663187",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:39:29.753945",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:40:50.625018",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:41:36.178478",
+    "hour": 11
+  },
+  {
+    "emotion": "frustrated",
+    "source": "text",
+    "timestamp": "2026-05-11T11:43:00.043078",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:46:34.950889",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:47:29.001892",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:48:49.242258",
+    "hour": 11
+  },
+  {
+    "emotion": "frustrated",
+    "source": "text",
+    "timestamp": "2026-05-11T11:49:34.174298",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:50:20.144263",
+    "hour": 11
+  },
+  {
+    "emotion": "sad",
+    "source": "text",
+    "timestamp": "2026-05-11T11:50:57.178730",
+    "hour": 11
+  },
+  {
+    "emotion": "sad",
+    "source": "text",
+    "timestamp": "2026-05-11T11:51:20.629778",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:51:54.456287",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:52:26.591340",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:53:32.354901",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:54:04.124849",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:54:39.791173",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-11T11:55:38.210895",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:56:44.746427",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:58:29.953259",
+    "hour": 11
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-11T11:59:30.857278",
+    "hour": 11
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:06:20.773319",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:08:23.771546",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:09:31.573260",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:10:25.532193",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:11:27.875132",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:13:16.019425",
+    "hour": 9
+  },
+  {
+    "emotion": "frustrated",
+    "source": "text",
+    "timestamp": "2026-05-12T09:15:57.858986",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:16:41.824452",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-12T09:17:21.514816",
+    "hour": 9
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-12T09:18:15.670759",
+    "hour": 9
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:14:46.351799",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:16:54.257237",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:19:53.998642",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:21:05.271950",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:22:00.258001",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:23:11.863097",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:24:23.726928",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:25:53.517913",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:26:30.706731",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T12:28:48.181150",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:02:11.752998",
+    "hour": 13
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-19T13:04:01.240061",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:05:12.044809",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:06:41.118337",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:07:10.334837",
+    "hour": 13
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-19T13:08:20.521522",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:09:07.735209",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:12:01.842288",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:12:32.369740",
+    "hour": 13
+  },
+  {
+    "emotion": "sad",
+    "source": "text",
+    "timestamp": "2026-05-19T13:13:17.639567",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:14:13.158076",
+    "hour": 13
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-19T13:15:12.057927",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:16:15.708644",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:16:57.772065",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:17:53.746971",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:20:54.100420",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:21:40.167052",
+    "hour": 13
+  },
+  {
+    "emotion": "curious",
+    "source": "text",
+    "timestamp": "2026-05-19T13:22:21.586242",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:23:39.212601",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-05-19T13:24:15.210632",
+    "hour": 13
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:33:14.589508",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:33:42.418174",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:34:02.257605",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:34:24.680660",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:34:40.371419",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:34:59.245432",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:35:15.389850",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:35:32.348910",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:35:51.711243",
+    "hour": 12
+  },
+  {
+    "emotion": "neutral",
+    "source": "text",
+    "timestamp": "2026-06-10T12:36:12.196520",
+    "hour": 12
+  }
+]

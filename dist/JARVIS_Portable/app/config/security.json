@@ -1,0 +1,60 @@
+{
+  "pin_hash": "0c052f879f699a896df1494e4b9c97935f6d9bfa5f299f4ccbad624d987ca69b",
+  "owner_name": "Boss",
+  "setup_complete": true,
+  "setup_date": "2026-04-17T09:45:48.075406",
+  "auto_lock_timeout": 300,
+  "security_events": [
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260405_194236",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260405_194236.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260405_194236.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260405_194240",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260405_194240.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260405_194240.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260406_092946",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260406_092946.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260406_092946.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260408_125205",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260408_125205.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260408_125205.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260408_125233",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260408_125233.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260408_125233.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260408_125237",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260408_125237.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260408_125237.png"
+    },
+    {
+      "type": "intruder_detected",
+      "timestamp": "20260415_132838",
+      "camera_photo": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\intruder_20260415_132838.jpg",
+      "screenshot": "c:\\Users\\dell\\OneDrive\\Desktop\\JARVIS GOAT\\data\\security\\intruders\\screen_20260415_132838.png"
+    }
+  ],
+  "last_location": {
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "country": "IN",
+    "ip": "103.13.42.2",
+    "coordinates": "12.9719,77.5937",
+    "isp": "AS146902 BIGVENTURES MEDIA PVT LTD",
+    "timestamp": "2026-04-06T21:04:33.468789"
+  }
+}
