@@ -1,0 +1,10 @@
+python311.zip
+.
+Lib
+Lib\tkinter
+DLLs
+
+# Uncomment to run site.main() automatically
+import site
+
+../app
