@@ -1,4 +1,4 @@
-# 🤖 JARVIS GOAT — Fully Local AI Voice Assistant
+# 🤖 JARVIS — Fully Local AI Voice Assistant
 
 > **Just A Rather Very Intelligent System** — your personal, private, AI-powered computer operator.
 
